@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HaikaruRTAI - PersonaPlex</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>HaikaruRTAI</h1>
+            <p>Powered by NVIDIA PersonaPlex</p>
+        </header>
+
+        <main>
+            <div class="call-card">
+                <div class="avatar-container">
+                    <div class="avatar">
+                        <div class="pulse"></div>
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=NVIDIA" alt="AI Avatar">
+                    </div>
+                </div>
+
+                <div class="status-container">
+                    <h2 id="status">Ready to Call</h2>
+                    <p id="sub-status">Persona: Natural Assistant</p>
+                </div>
+
+                <div class="visualizer-container">
+                    <canvas id="visualizer"></canvas>
+                </div>
+
+                <div class="controls">
+                    <button id="call-btn" class="btn-call">
+                        <span class="icon">📞</span>
+                        <span class="text">Start Call</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 HaikaruRTAI - Ultra Low Latency AI</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
